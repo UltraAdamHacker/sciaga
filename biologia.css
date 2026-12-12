@@ -1,0 +1,83 @@
+* {
+    color: white;
+}
+:root {
+    --bgc: rgb(16, 39, 25);
+    --bc: rgb(28, 58, 41);
+    --bbgc: rgb(10, 25, 16);
+    --highlight: lime;
+}
+body {
+    background-color: var(--bbgc);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title{
+    background-color: var(--bgc);
+    border-color: var(--bc);
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 5px;
+}
+
+.tile{
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    background-color: var(--bgc);
+    border-color: var(--bc);
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 0.5px;
+    margin: 10px;
+    width: 500px;
+    height: min-content;
+    break-inside: avoid;
+    img {
+        max-width: 500px;
+    }
+}
+
+#top {
+    display: grid;
+    justify-content: center;
+}
+
+#top h1 {
+    margin-bottom: 10px;
+}
+
+#search {
+    width: 0;
+    min-width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    padding: 5px 10px;
+    background-color: var(--bbgc);
+    border: 1px solid var(--bc);
+    border-radius: 10px;
+    font: inherit;
+}
+
+.intro {
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    color:var(--highlight);
+}
+.container {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: auto auto;
+    columns: 2;
+}
+
+.tile.match {
+    border-color: var(--highlight);
+}
+
+.tile.current {
+    background-color: var(--bgc);
+}
