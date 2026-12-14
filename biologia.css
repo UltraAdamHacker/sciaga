@@ -41,6 +41,25 @@ body {
 #top {
     display: grid;
     justify-content: center;
+    position: relative;
+}
+
+.arrow {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 50%;
+    aspect-ratio: 1;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    text-decoration: none;
+    background-color: var(--bgc);
+    border: 5px solid var(--bc);
+    border-radius: 10px;
 }
 
 #top h1 {
@@ -74,10 +93,7 @@ h3 {
     columns: 2;
 }
 
-.tile.match {
-    border-color: var(--highlight);
-}
 
-.tile.current {
-    background-color: var(--bgc);
+.hide {
+    display: none;
 }
