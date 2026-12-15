@@ -1,56 +1,116 @@
+:root {
+    --bgc: rgb(34, 36, 40);
+    --bc: rgb(56, 59, 65);
+    --bbgc: rgb(20, 21, 24);
+}
+
 body {
-    background-color: black;
-}
-h1 {
-    font-size: 150px;
-}
-#top {
+    background-color: var(--bbgc);
     color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+    background-color: var(--bgc);
+    border: 5px solid var(--bc);
+    border-radius: 10px;
+}
+
+#top {
+    display: grid;
+    justify-content: center;
+}
+
+.intro {
     display: flex;
     justify-content: center;
-    border-bottom: 10px;
-    border-bottom-style: solid;
-    border-width: 5px;
-    border-color: bisque;
-    margin-bottom: 30px;
-
-}
-a:hover {
-    transform: scale(1.1);
 }
 
-a, a:visited {
-    text-decoration: none;
-    font-size: 100px;
-    padding: 10px;
-    justify-content: center;
-    border-radius: 50px;
-    border-style: solid;
-    border-width: 0.5px;
-    margin: 10px;
-    display: inline-block;
-    height: min-content;
-    scale: 100%;
-    transition-duration: 0.4s;
-    transition-delay: 0.05s;
-}
-#biologia a {
-    background-color: rgb(16, 39, 25);
-    border-color: rgb(28, 58, 41);
-    color: rgb(150, 235, 184);
-
-}
-#fizyka a {
-    background-color: rgb(23, 34, 56);
-    border-color: rgb(38, 52, 79);
-    color: rgb(150, 185, 245);
-}
-#chemia a {
-    background-color: rgb(56, 23, 40);
-    border-color: rgb(79, 38, 59);
-    color: rgb(245, 150, 200);
-}
 .container {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+    align-items: flex-start;
+}
+
+.tile {
+    box-sizing: border-box;
+    width: 300px;
+    max-width: 100%;
+    margin: 10px;
+}
+
+.tile summary,
+.menu {
+    color: var(--text, white);
+    background-color: var(--tile-bg, var(--bgc));
+    border: 1px solid var(--tile-border, var(--bc));
+    border-radius: 10px;
+}
+
+.tile summary {
+    padding: 30px 10px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    list-style: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.tile summary::-webkit-details-marker {
+    display: none;
+}
+
+.tile summary::after {
+    display: inline-block;
+    margin-left: 10px;
+    transition: transform 0.2s;
+}
+
+.tile[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.tile summary:hover,
+.tile summary:focus-visible {
+    transform: scale(1.05);
+}
+
+.menu {
+    margin-top: 10px;
+    padding: 5px;
+}
+
+.menu a {
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    color: inherit;
+    font-size: 20px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    background-color: var(--tile-border, var(--bc));
+}
+
+#biologia {
+    --tile-bg: rgb(16, 39, 25);
+    --tile-border: rgb(28, 58, 41);
+    --text: rgb(150, 235, 184);
+}
+
+#fizyka {
+    --tile-bg: rgb(23, 34, 56);
+    --tile-border: rgb(38, 52, 79);
+    --text: rgb(150, 185, 245);
+}
+
+#chemia {
+    --tile-bg: rgb(56, 23, 40);
+    --tile-border: rgb(79, 38, 59);
+    --text: rgb(245, 150, 200);
 }

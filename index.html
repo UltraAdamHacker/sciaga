@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,19 +7,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="top">
-        <h1>E-Sciąga</h1>
+    <div id="top" class="title">
+        <h1>E-Ściąga</h1>
+    </div>
+    <div class="intro">
+        <p>Przedmioty</p>
     </div>
     <div class="container">
-        <div class="tile" id="biologia">
-            <a href="./biologia.html">Biologia</a>
-        </div>
-        <div class="tile" id="fizyka">
-            <a href="./fizyka.html">Fizyka</a>
-        </div>
-            <div class="tile" id="chemia">
-                <a href="./chemia.html">Chemia</a>
-        </div>
+        <details class="tile" id="biologia" name="przedmioty">
+            <summary>Biologia</summary>
+            <div class="menu">
+                <a href="./16-12-2026.html">16-12-2026</a>
+            </div>
+        </details>
+        <details class="tile" id="fizyka"  name="przedmioty">
+            <summary>Fizyka</summary>
+            <div class="menu">
+                <a href="./17-12-2026.html">17-12-2026</a>
+            </div>
+        </details>
+        <details class="tile" id="chemia" name="przedmioty">
+            <summary>Chemia</summary>
+            <div class="menu">
+                <a href="./15-12-2026.html">15-12-2026</a>
+            </div>
+        </details>
     </div>
 </body>
 </html>
